@@ -52,3 +52,9 @@ You can keep on doing this to create contiguous objects.
 ## reduce size of an image
 
 Open in `gimp` export in lower quality. (for example 60%)
+
+## jpg to pdf
+
+```
+magick convert my_image.jpg my_image.pdf
+```
