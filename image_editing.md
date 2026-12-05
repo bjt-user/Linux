@@ -48,3 +48,7 @@ On the left side further down left click on the brush and select the shape of yo
 Left click on the canvas once to make a dot. Now hold the shift key.\
 Then you can select a second point which will be the end point of the line.\
 You can keep on doing this to create contiguous objects.
+
+## reduce size of an image
+
+Open in `gimp` export in lower quality. (for example 60%)
