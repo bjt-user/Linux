@@ -41,3 +41,10 @@ Make task 6 high priority:
 ```
 task 6 modify prio:H
 ```
+
+#### remove priority
+
+Remove the priority from task 8:
+```
+task 8 modify prio:
+```
