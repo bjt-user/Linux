@@ -34,3 +34,10 @@ This means that the task 3 should be completed before task 2.
 
 Task 3 will move up in urgency and task 2 will be reduced in urgency.\
 Also colors change.
+
+#### add priority
+
+Make task 6 high priority:
+```
+task 6 modify prio:H
+```
