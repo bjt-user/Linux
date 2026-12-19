@@ -69,13 +69,18 @@ Display today's date:
 
 #### declaring variables
 
+https://typst.app/docs/reference/scripting
+
 ```
 #let my_var = "hello"
 ```
 
 You can then use `my_var` in other constructs.
 
-But how do you use them???
+Using `my_var`:
+```
+#align(horizon)[#my_var]
+```
 
 #### defining functions
 
