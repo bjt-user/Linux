@@ -75,6 +75,8 @@ Display today's date:
 
 You can then use `my_var` in other constructs.
 
+But how do you use them???
+
 #### defining functions
 
 A simple function without arguments:
