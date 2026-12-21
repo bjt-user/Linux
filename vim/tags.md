@@ -17,6 +17,12 @@ For example if you have prototypes and function definitions in your `tags` \
 file, then you have two tags with the same name.\
 `vim` will use the **first** tag it finds in the `tags` file.
 
+#### jump with multiple matches
+
+If you have multiple matches you can go to the first match, place the cursor \
+on the match and hit `g` and then `]` to show all \
+matches and then select the number of the match you want to jump to.
+
 #### add custom tags file
 
 Put this in your filetype file:
